@@ -1,0 +1,85 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+:root {
+  --background: #0a0e1a;
+  --surface: #111827;
+  --surface-2: #1a2235;
+  --border: #1f2d45;
+  --text: #e2e8f0;
+  --text-muted: #64748b;
+  --brand: #0ea5e9;
+  --brand-dim: #0284c7;
+  --green: #10b981;
+  --yellow: #f59e0b;
+  --red: #ef4444;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: var(--background);
+  color: var(--text);
+  font-family: 'Inter', system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--surface); }
+::-webkit-scrollbar-thumb { background: var(--border); border-radius: 3px; }
+
+/* Prose overrides for dark mode */
+.prose {
+  color: var(--text) !important;
+  max-width: none !important;
+}
+.prose h1, .prose h2, .prose h3, .prose h4 {
+  color: #f1f5f9 !important;
+}
+.prose p, .prose li {
+  color: #cbd5e1 !important;
+}
+.prose strong {
+  color: #f1f5f9 !important;
+}
+.prose code {
+  background: var(--surface-2) !important;
+  color: var(--brand) !important;
+  border-radius: 4px;
+  padding: 2px 6px;
+  font-size: 0.85em;
+}
+.prose pre {
+  background: var(--surface-2) !important;
+  border: 1px solid var(--border) !important;
+  border-radius: 8px !important;
+}
+.prose blockquote {
+  border-left-color: var(--brand) !important;
+  color: #94a3b8 !important;
+}
+.prose hr {
+  border-color: var(--border) !important;
+}
+.prose a {
+  color: var(--brand) !important;
+}
+.prose table th {
+  background: var(--surface-2) !important;
+  color: #f1f5f9 !important;
+}
+.prose table td {
+  border-color: var(--border) !important;
+  color: #cbd5e1 !important;
+}
+.prose table tr:nth-child(even) td {
+  background: rgba(255,255,255,0.02) !important;
+}
